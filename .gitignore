@@ -1,0 +1,19 @@
+# Vivado / Xilinx
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+.Xil/
+*.runs/
+*.sim/
+*.cache/
+*.hw/
+*.ip_user_files/
+
+# Симуляция (Icarus Verilog / ModelSim / etc)
+*.vcd
+*.fst
+a.out
+*.wlf
+work/

@@ -1,0 +1,409 @@
+WARNING: instruction_rom.sv:25: $readmemh(program.hex): Not enough words in the file for the requested range [0:1023].
+cycle     0     CPU 0: Xxxxxxxx          CPU 1: Xxxxxxxx          CPU 2: Xxxxxxxx         
+cycle     1     CPU 0:                   CPU 1:                   CPU 2:                  
+cycle     2 rst CPU 0:                   CPU 1:                   CPU 2:                  
+cycle     3 rst CPU 0: 00000000          CPU 1: 00000000          CPU 2: 0000000c         
+cycle     4     CPU 0:                   CPU 1:                   CPU 2:                  
+cycle     5     CPU 0: 00000001          CPU 1:                   CPU 2:                  
+cycle     6     CPU 0:                   CPU 1: 00000001          CPU 2:                  
+cycle     7     CPU 0:                   CPU 1:                   CPU 2: 0000000d 00000001
+cycle     8     CPU 0: 00000002          CPU 1:                   CPU 2:                  
+cycle     9     CPU 0:                   CPU 1: 00000002          CPU 2:                  
+cycle    10     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    11     CPU 0: 00000003          CPU 1:                   CPU 2:                  
+cycle    12     CPU 0:                   CPU 1: 00000003          CPU 2:                  
+cycle    13     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00000002
+cycle    14     CPU 0: 00000004          CPU 1:                   CPU 2:                  
+cycle    15     CPU 0:                   CPU 1: 00000004          CPU 2:                  
+cycle    16     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    17     CPU 0: 00000005          CPU 1:                   CPU 2:                  
+cycle    18     CPU 0:                   CPU 1: 00000005          CPU 2:                  
+cycle    19     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    20     CPU 0: 00000006          CPU 1:                   CPU 2:                  
+cycle    21     CPU 0:                   CPU 1: 00000006          CPU 2:                  
+cycle    22     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00000006
+cycle    23     CPU 0: 00000007 00000000 CPU 1:                   CPU 2:                  
+cycle    24     CPU 0:                   CPU 1: 00000007 00000000 CPU 2:                  
+cycle    25     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    26     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    27     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    28     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    29     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    30     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    31     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00000018
+cycle    32     CPU 0: 0000000a 00000001 CPU 1:                   CPU 2:                  
+cycle    33     CPU 0:                   CPU 1: 0000000a 00000001 CPU 2:                  
+cycle    34     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    35     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    36     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    37     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    38     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    39     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    40     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00000078
+cycle    41     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    42     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    43     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    44     CPU 0: 0000000a          CPU 1:                   CPU 2:                  
+cycle    45     CPU 0:                   CPU 1: 0000000a          CPU 2:                  
+cycle    46     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    47     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    48     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    49     CPU 0:                   CPU 1:                   CPU 2: 0000000f 000002d0
+cycle    50     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    51     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    52     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    53     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    54     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    55     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    56     CPU 0: 0000000a 00000002 CPU 1:                   CPU 2:                  
+cycle    57     CPU 0:                   CPU 1: 0000000a 00000002 CPU 2:                  
+cycle    58     CPU 0:                   CPU 1:                   CPU 2: 0000000f 000013b0
+cycle    59     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    60     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    61     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    62     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    63     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    64     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    65     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    66     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    67     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00009d80
+cycle    68     CPU 0: 0000000a 00000003 CPU 1:                   CPU 2:                  
+cycle    69     CPU 0:                   CPU 1: 0000000a 00000003 CPU 2:                  
+cycle    70     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    71     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    72     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    73     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    74     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    75     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    76     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00058980
+cycle    77     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    78     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    79     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    80     CPU 0: 0000000a 00000005 CPU 1:                   CPU 2:                  
+cycle    81     CPU 0:                   CPU 1: 0000000a 00000005 CPU 2:                  
+cycle    82     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    83     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    84     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    85     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00375f00
+cycle    86     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    87     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle    88     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    89     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle    90     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle    91     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle    92     CPU 0: 0000000a 00000008 CPU 1:                   CPU 2:                  
+cycle    93     CPU 0:                   CPU 1: 0000000a 00000008 CPU 2:                  
+cycle    94     CPU 0:                   CPU 1:                   CPU 2: 0000000f 02611500
+cycle    95     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle    96     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle    97     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle    98     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle    99     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   100     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   101     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   102     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   103     CPU 0:                   CPU 1:                   CPU 2: 0000000f 1c8cfc00
+cycle   104     CPU 0: 0000000a 0000000d CPU 1:                   CPU 2:                  
+cycle   105     CPU 0:                   CPU 1: 0000000a 0000000d CPU 2:                  
+cycle   106     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   107     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   108     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   109     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   110     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   111     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   112     CPU 0:                   CPU 1:                   CPU 2: 0000000f 7328cc00
+cycle   113     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   114     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   115     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   116     CPU 0: 0000000a 00000015 CPU 1:                   CPU 2:                  
+cycle   117     CPU 0:                   CPU 1: 0000000a 00000015 CPU 2:                  
+cycle   118     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   119     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   120     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   121     CPU 0:                   CPU 1:                   CPU 2: 0000000f 4c3b2800
+cycle   122     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   123     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   124     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   125     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   126     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   127     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   128     CPU 0: 0000000a 00000022 CPU 1:                   CPU 2:                  
+cycle   129     CPU 0:                   CPU 1: 0000000a 00000022 CPU 2:                  
+cycle   130     CPU 0:                   CPU 1:                   CPU 2: 0000000f 77775800
+cycle   131     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   132     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   133     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   134     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   135     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   136     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   137     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   138     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   139     CPU 0:                   CPU 1:                   CPU 2: 0000000f 77758000
+cycle   140     CPU 0: 0000000a 00000037 CPU 1:                   CPU 2:                  
+cycle   141     CPU 0:                   CPU 1: 0000000a 00000037 CPU 2:                  
+cycle   142     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   143     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   144     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   145     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   146     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   147     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   148     CPU 0:                   CPU 1:                   CPU 2: 0000000f eecd8000
+cycle   149     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   150     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   151     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   152     CPU 0: 0000000a 00000059 CPU 1:                   CPU 2:                  
+cycle   153     CPU 0:                   CPU 1: 0000000a 00000059 CPU 2:                  
+cycle   154     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   155     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   156     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   157     CPU 0:                   CPU 1:                   CPU 2: 0000000f ca730000
+cycle   158     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   159     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   160     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   161     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   162     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   163     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   164     CPU 0: 0000000a 00000090 CPU 1:                   CPU 2:                  
+cycle   165     CPU 0:                   CPU 1: 0000000a 00000090 CPU 2:                  
+cycle   166     CPU 0:                   CPU 1:                   CPU 2: 0000000f 06890000
+cycle   167     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   168     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   169     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   170     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   171     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   172     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   173     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   174     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   175     CPU 0:                   CPU 1:                   CPU 2: 0000000f 82b40000
+cycle   176     CPU 0: 0000000a 000000e9 CPU 1:                   CPU 2:                  
+cycle   177     CPU 0:                   CPU 1: 0000000a 000000e9 CPU 2:                  
+cycle   178     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   179     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   180     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   181     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   182     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   183     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   184     CPU 0:                   CPU 1:                   CPU 2: 0000000f b8c40000
+cycle   185     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   186     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   187     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   188     CPU 0: 0000000a 00000179 CPU 1:                   CPU 2:                  
+cycle   189     CPU 0:                   CPU 1: 0000000a 00000179 CPU 2:                  
+cycle   190     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   191     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   192     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   193     CPU 0:                   CPU 1:                   CPU 2: 0000000f e0d80000
+cycle   194     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   195     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   196     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   197     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   198     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   199     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   200     CPU 0: 0000000a 00000262 CPU 1:                   CPU 2:                  
+cycle   201     CPU 0:                   CPU 1: 0000000a 00000262 CPU 2:                  
+cycle   202     CPU 0:                   CPU 1:                   CPU 2: 0000000f 33680000
+cycle   203     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   204     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   205     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   206     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   207     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   208     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   209     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   210     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   211     CPU 0:                   CPU 1:                   CPU 2: 0000000f d1c00000
+cycle   212     CPU 0: 0000000a 000003db CPU 1:                   CPU 2:                  
+cycle   213     CPU 0:                   CPU 1: 0000000a 000003db CPU 2:                  
+cycle   214     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   215     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   216     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   217     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   218     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   219     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   220     CPU 0:                   CPU 1:                   CPU 2: 0000000f 7bc00000
+cycle   221     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   222     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   223     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   224     CPU 0: 0000000a 0000063d CPU 1:                   CPU 2:                  
+cycle   225     CPU 0:                   CPU 1: 0000000a 0000063d CPU 2:                  
+cycle   226     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   227     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   228     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   229     CPU 0:                   CPU 1:                   CPU 2: 0000000f 91800000
+cycle   230     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   231     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   232     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   233     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   234     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   235     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   236     CPU 0: 0000000a 00000a18 CPU 1:                   CPU 2:                  
+cycle   237     CPU 0:                   CPU 1: 0000000a 00000a18 CPU 2:                  
+cycle   238     CPU 0:                   CPU 1:                   CPU 2: 0000000f 58800000
+cycle   239     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   240     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   241     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   242     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   243     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   244     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   245     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   246     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   247     CPU 0:                   CPU 1:                   CPU 2: 0000000f ae000000
+cycle   248     CPU 0: 0000000a 00001055 CPU 1:                   CPU 2:                  
+cycle   249     CPU 0:                   CPU 1: 0000000a 00001055 CPU 2:                  
+cycle   250     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   251     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   252     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   253     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   254     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   255     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   256     CPU 0:                   CPU 1:                   CPU 2: 0000000f b6000000
+cycle   257     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   258     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   259     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   260     CPU 0: 0000000a 00001a6d CPU 1:                   CPU 2:                  
+cycle   261     CPU 0:                   CPU 1: 0000000a 00001a6d CPU 2:                  
+cycle   262     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   263     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   264     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   265     CPU 0:                   CPU 1:                   CPU 2: 0000000f 54000000
+cycle   266     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   267     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   268     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   269     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   270     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   271     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   272     CPU 0: 0000000a 00002ac2 CPU 1:                   CPU 2:                  
+cycle   273     CPU 0:                   CPU 1: 0000000a 00002ac2 CPU 2:                  
+cycle   274     CPU 0:                   CPU 1:                   CPU 2: 0000000f 2c000000
+cycle   275     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   276     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   277     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   278     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   279     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   280     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   281     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   282     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   283     CPU 0:                   CPU 1:                   CPU 2: 0000000f 80000000
+cycle   284     CPU 0: 0000000a 0000452f CPU 1:                   CPU 2:                  
+cycle   285     CPU 0:                   CPU 1: 0000000a 0000452f CPU 2:                  
+cycle   286     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   287     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   288     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   289     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   290     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   291     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   292     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   293     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   294     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   295     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   296     CPU 0: 0000000a 00006ff1 CPU 1:                   CPU 2:                  
+cycle   297     CPU 0:                   CPU 1: 0000000a 00006ff1 CPU 2:                  
+cycle   298     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   299     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   300     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   301     CPU 0:                   CPU 1:                   CPU 2: 0000000f 00000000
+cycle   302     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   303     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   304     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   305     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   306     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   307     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   308     CPU 0: 0000000a 0000b520 CPU 1:                   CPU 2:                  
+cycle   309     CPU 0:                   CPU 1: 0000000a 0000b520 CPU 2:                  
+cycle   310     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   311     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   312     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   313     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   314     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   315     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   316     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   317     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   318     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   319     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   320     CPU 0: 0000000a 00012511 CPU 1:                   CPU 2:                  
+cycle   321     CPU 0:                   CPU 1: 0000000a 00012511 CPU 2:                  
+cycle   322     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   323     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   324     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   325     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   326     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   327     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   328     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   329     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   330     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   331     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   332     CPU 0: 0000000a 0001da31 CPU 1:                   CPU 2:                  
+cycle   333     CPU 0:                   CPU 1: 0000000a 0001da31 CPU 2:                  
+cycle   334     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   335     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   336     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   337     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   338     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   339     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   340     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   341     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   342     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   343     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   344     CPU 0: 0000000a 0002ff42 CPU 1:                   CPU 2:                  
+cycle   345     CPU 0:                   CPU 1: 0000000a 0002ff42 CPU 2:                  
+cycle   346     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   347     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   348     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   349     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   350     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   351     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   352     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   353     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   354     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   355     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   356     CPU 0: 0000000a 0004d973 CPU 1:                   CPU 2:                  
+cycle   357     CPU 0:                   CPU 1: 0000000a 0004d973 CPU 2:                  
+cycle   358     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   359     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   360     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   361     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   362     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   363     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   364     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   365     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   366     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   367     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   368     CPU 0: 0000000a 0007d8b5 CPU 1:                   CPU 2:                  
+cycle   369     CPU 0:                   CPU 1: 0000000a 0007d8b5 CPU 2:                  
+cycle   370     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   371     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   372     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   373     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   374     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   375     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   376     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   377     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   378     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   379     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   380     CPU 0: 0000000a 000cb228 CPU 1:                   CPU 2:                  
+cycle   381     CPU 0:                   CPU 1: 0000000a 000cb228 CPU 2:                  
+cycle   382     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   383     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   384     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   385     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   386     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   387     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   388     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   389     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   390     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   391     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   392     CPU 0: 0000000a 00148add CPU 1:                   CPU 2:                  
+cycle   393     CPU 0:                   CPU 1: 0000000a 00148add CPU 2:                  
+cycle   394     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   395     CPU 0: 0000000b          CPU 1:                   CPU 2:                  
+cycle   396     CPU 0:                   CPU 1: 0000000b          CPU 2:                  
+cycle   397     CPU 0:                   CPU 1:                   CPU 2: 0000000e         
+cycle   398     CPU 0: 00000008          CPU 1:                   CPU 2:                  
+cycle   399     CPU 0:                   CPU 1: 00000008          CPU 2:                  
+cycle   400     CPU 0:                   CPU 1:                   CPU 2: 0000000f         
+cycle   401     CPU 0: 00000009          CPU 1:                   CPU 2:                  
+cycle   402     CPU 0:                   CPU 1: 00000009          CPU 2:                  
+cycle   403     CPU 0:                   CPU 1:                   CPU 2: 00000010         
+cycle   404     CPU 0: 0000000a 00213d05 CPU 1:                   CPU 2:                  
+cycle   405     CPU 0:                   CPU 1: 0000000a 00213d05 CPU 2:                  
+cycle   406    tb.sv PASS
+ CPU 0:
